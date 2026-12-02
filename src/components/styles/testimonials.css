@@ -1,0 +1,32 @@
+.testimonials .swiper {
+  padding: 4px 2px 44px;
+}
+.testimonial-card {
+  min-height: 220px;
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.03);
+}
+.testimonial-top {
+  display: flex;
+  justify-content: space-between;
+  color: var(--accent);
+}
+.testimonial-top span {
+  display: flex;
+  gap: 3px;
+  color: #f6c85f;
+  font-size: 12px;
+}
+.testimonial-card p {
+  color: #c6cfdb;
+  line-height: 1.7;
+}
+.testimonial-card h3 {
+  margin: 20px 0 4px;
+}
+.testimonial-card > span {
+  color: var(--muted);
+  font-size: 13px;
+}
