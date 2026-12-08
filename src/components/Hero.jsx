@@ -9,7 +9,7 @@ function Hero() {
       <div className="hero-content">
         <span className="eyebrow">Welcome to my portfolio</span>
         <h1>
-          Frontend <span>Developer</span>
+          <span>Developer</span>
         </h1>
         <p>
           I build responsive web applications with clean code, thoughtful UI,
@@ -18,7 +18,7 @@ function Hero() {
         <div className="hero-actions">
           <a
             className="button button-primary"
-            href="/UBAID_Azmi.pdf"
+            href="/public/Ubaid-Azmi.pdf"
             target="_blank"
             rel="noreferrer"
           >

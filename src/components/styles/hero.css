@@ -47,17 +47,12 @@
   width: min(340px, 100%);
   aspect-ratio: 1;
   padding: 10px;
-  border-radius: 50%;
-  background: linear-gradient(135deg, var(--accent), var(--accent-2));
-  box-shadow: 0 25px 70px rgba(62, 205, 252, 0.15);
+  box-shadow: 0 50px 70px rgba(62, 205, 252, 0);
 }
 .hero-image-wrap img {
-  width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: center;
-  border-radius: 50%;
-  border: 6px solid #0a1729;
 }
 @media (max-width: 760px) {
   .hero {

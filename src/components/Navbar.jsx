@@ -30,7 +30,12 @@ function Navbar() {
         </ul>
       </nav>
 
-      <a className="button button-primary" href="/UBAID_Azmi.pdf" target="_blank" rel="noreferrer">
+      <a
+        className="button button-primary"
+        href="/public/Ubaid-Azmi.pdf"
+        target="_blank"
+        rel="noreferrer"
+      >
         Hire Me
       </a>
     </header>
