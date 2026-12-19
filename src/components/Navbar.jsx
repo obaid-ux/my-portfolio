@@ -32,7 +32,7 @@ function Navbar() {
 
       <a
         className="button button-primary"
-        href="/public/Ubaid-Azmi.pdf"
+        href="/Ubaid-Azmi.pdf"
         target="_blank"
         rel="noreferrer"
       >
